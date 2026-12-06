@@ -1,0 +1,30 @@
+{"text": "Hi, I see two identical debits on my statement for the same subscription. Can you reverse one?", "category": "billing", "priority": "normal"}
+{"text": "Your system billed me even though I cancelled last week. I want my money back.", "category": "billing", "priority": "normal"}
+{"text": "Need a tax invoice with our company GSTIN for last quarter's payments, no hurry.", "category": "billing", "priority": "low"}
+{"text": "The price on my renewal is higher than what was advertised. Please explain.", "category": "billing", "priority": "normal"}
+{"text": "Card payment keeps getting declined at checkout although my bank says it's fine", "category": "billing", "priority": "normal"}
+{"text": "We were overcharged on all 40 seats and finance needs this corrected before month end closes TODAY", "category": "billing", "priority": "urgent"}
+{"text": "When I click on Reports the page just spins forever and nothing shows up.", "category": "technical", "priority": "normal"}
+{"text": "Since the update yesterday the mobile app closes by itself as soon as I log in.", "category": "technical", "priority": "normal"}
+{"text": "Our integration is failing, every call to your endpoint gives a 503. Production orders are stuck, please help right now!", "category": "technical", "priority": "urgent"}
+{"text": "Uploading attachments bigger than 5MB fails with a generic error message.", "category": "technical", "priority": "normal"}
+{"text": "The calendar shows meetings in the wrong timezone.", "category": "technical", "priority": "normal"}
+{"text": "Dashboard charts look blank in Firefox but work in Chrome", "category": "technical", "priority": "low"}
+{"text": "I'm locked out. The reset link says it has expired every time I click it.", "category": "account", "priority": "normal"}
+{"text": "Please remove all my personal information from your platform.", "category": "account", "priority": "normal"}
+{"text": "I got a login alert from a device I don't own. Has my account been hacked? Please secure it immediately!", "category": "account", "priority": "urgent"}
+{"text": "How can I switch the registered mobile number on my profile?", "category": "account", "priority": "low"}
+{"text": "I'd like to set up an authenticator app for extra security on my login.", "category": "account", "priority": "low"}
+{"text": "Can you merge my two accounts into one? I signed up twice by mistake.", "category": "account", "priority": "normal"}
+{"text": "Package still not here after two weeks, the tracking page has been stuck on 'in transit'.", "category": "shipping", "priority": "normal"}
+{"text": "The box arrived crushed and the glass inside is broken.", "category": "shipping", "priority": "normal"}
+{"text": "I ordered the blue model but you sent me a black one.", "category": "shipping", "priority": "normal"}
+{"text": "Is it possible to redirect my parcel to my office instead of home?", "category": "shipping", "priority": "low"}
+{"text": "App says my parcel was delivered yesterday but nothing came to my door.", "category": "shipping", "priority": "normal"}
+{"text": "These medicines were supposed to arrive today and my father needs them urgently, where is the delivery?", "category": "shipping", "priority": "urgent"}
+{"text": "Just wanted to say the new interface is really clean, well done!", "category": "feedback", "priority": "low"}
+{"text": "It would help a lot if reports could be scheduled to email automatically.", "category": "feedback", "priority": "low"}
+{"text": "The agent I chatted with yesterday solved my issue in minutes, thank you.", "category": "feedback", "priority": "low"}
+{"text": "Honestly the new menu layout is harder to use than the old one.", "category": "feedback", "priority": "low"}
+{"text": "Any plans to support Marathi in the app?", "category": "feedback", "priority": "low"}
+{"text": "Please consider adding a bulk delete option for old files.", "category": "feedback", "priority": "low"}
